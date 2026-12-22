@@ -1,3 +1,5 @@
+> **RETIRED:** This repository is retired and preserved read-only as historical archive. Active development has moved to **aien-architecture-mv** ([Interplane](https://interplane.io/drakestapleton/aien-architecture-mv) | [GitHub](https://github.com/drakestapleton/aien-architecture-mv)) and **omega-mv** ([Interplane](https://interplane.io/drakestapleton/omega-mv) | [GitHub](https://github.com/drakestapleton/omega-mv)), specifically `si/architecture/`.
+
 # AIEN Architecture
 
 Canonical architecture, flows, boundaries, decisions, research notes, and implementation roadmap for the AIEN ecosystem.
